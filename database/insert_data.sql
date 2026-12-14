@@ -1,30 +1,30 @@
-INSERT INTO depot (id, nom) VALUES
+INSERT INTO depots (id, nom) VALUES
   (1, 'Dépôt Central'),
   (2, 'Dépôt Anosy');
 
-INSERT INTO zone (id, nom) VALUES
+INSERT INTO zones_livraison (id, nom) VALUES
   (1, 'Analakely'),
   (2, 'Ivandry'),
   (3, 'Ankorondrano'),
   (4, 'Anosibe');
 
-INSERT INTO distance_trajet (depot_id, zone_id, distance_km) VALUES
+INSERT INTO distances_trajets (depot_id, zone_id, distance_km) VALUES
   (1, 1, 20), (1, 2, 28), (1, 3, 36), (1, 4, 24),
   (2, 1, 16), (2, 2, 32), (2, 3, 26), (2, 4, 12);
 
-INSERT INTO moto (id, immatriculation, modele) VALUES
+INSERT INTO motos (id, immatriculation, modele) VALUES
   (1, '1234 TBA', 'Yamaha'),
   (2, '5678 TBB', 'Honda'),
   (3, '9012 TBC', 'Suzuki'),
   (4, '3456 TBD', 'TVS');
 
-INSERT INTO livreur (id, nom, prenom) VALUES
+INSERT INTO livreurs (id, nom, prenom) VALUES
   (1, 'Rakoto', 'Jean'),
   (2, 'Rabe', 'Paul'),
   (3, 'Raso', 'Marie'),
   (4, 'Andria', 'Lova');
 
-INSERT INTO tournee
+INSERT INTO tournees
   (id, date_debut, date_fin, livreur_id, moto_id, depot_id, zone_id, distance_km, recette, carburant)
 VALUES
   (1, '2026-10-30 08:00:00', '2026-10-30 09:30:00', 1, 1, 1, 1, 20, 50000, 10000),
@@ -43,12 +43,12 @@ VALUES
   (14, '2026-12-01 10:30:00', '2026-12-01 12:00:00', 3, 3, 1, 3, 36, 68000, 14500),
   (15, '2026-12-01 10:30:00', '2026-12-01 12:00:00', 4, 4, 2, 1, 16, 50000, 10000);
 
-INSERT INTO panne (id, moto_id, date_debut, date_fin, motif) VALUES
+INSERT INTO pannes (id, moto_id, date_debut, date_fin, motif) VALUES
   (1, 4, '2026-10-31 00:00:00', '2026-11-02 23:59:59', 'Panne moteur - chevauche deux mois'),
   (2, 3, '2026-11-15 08:00:00', '2026-11-16 18:00:00', 'Crevaison');
 
-INSERT INTO versement_minimum (moto_id, montant_min) VALUES
+INSERT INTO versements_minimums (moto_id, montant_min) VALUES
   (1, 30000), (2, 40000), (3, 50000), (4, 35000);
 
-INSERT INTO parametre_salaire (date_effective, taux_inferieur, taux_superieur) VALUES
+INSERT INTO parametres_salaires (date_effective, taux_inferieur, taux_superieur) VALUES
   ('2026-01-01', 0.08, 0.25);
