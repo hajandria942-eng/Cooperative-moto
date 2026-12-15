@@ -13,9 +13,6 @@ La table `tournees` contient `date_debut`, `date_fin`, `recette`, `carburant`,
 
 Le MCD et le MLD sont dans [database/schema.pdf](database/schema.pdf).
 
-Connecté à MySQL comme administrateur (`root`), créer la base et l'utilisateur
-(remplacer `change-me` par un mot de passe personnel) :
-
 ```sql
 CREATE DATABASE coop_moto;
 ```
@@ -31,3 +28,12 @@ mysql -u root -p coop_moto < database/insert_data.sql
 Si une base contient déjà l'ancien schéma singulier, sauvegarde-la puis
 réimporte ces scripts dans une base vide; `create_tables.sql` n'est pas un
 script de migration.
+
+## Pannes
+
+- Saisir une panne : `GET /pannes/nouvelle`
+- Voir les motos disponibles à une date : `GET /motos/disponibles?date=AAAA-MM-JJ`
+- Voir le taux mensuel par moto : `GET /rapports/taux-pannes?annee=2026`
+
+Le taux compte les dates calendaires de panne (bornes incluses), même quand une
+période traverse plusieurs mois, puis le rapporte à 25 jours ouvrés par mois.
