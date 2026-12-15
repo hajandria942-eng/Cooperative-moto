@@ -18,16 +18,14 @@ Connecté à MySQL comme administrateur (`root`), créer la base et l'utilisateu
 
 ```sql
 CREATE DATABASE coop_moto;
-CREATE USER 'coop_moto'@'localhost' IDENTIFIED BY '';
-GRANT ALL PRIVILEGES ON coop_moto.* TO 'coop_moto'@'localhost';
 ```
 
 Depuis la racine du projet, créer les tables puis insérer les données dans une
 base vide :
 
 ```sh
-mysql -u coop_moto -p coop_moto < database/create_tables.sql
-mysql -u coop_moto -p coop_moto < database/insert_data.sql
+mysql -u root -p coop_moto < database/create_tables.sql
+mysql -u root -p coop_moto < database/insert_data.sql
 ```
 
 Si une base contient déjà l'ancien schéma singulier, sauvegarde-la puis

@@ -1,3 +1,6 @@
+CREATE DATABASE coop_moto;
+use coop_moto;
+
 CREATE TABLE motos (
   id INT UNSIGNED NOT NULL AUTO_INCREMENT,
   immatriculation VARCHAR(32) NOT NULL,
