@@ -18,7 +18,7 @@ Connecté à MySQL comme administrateur (`root`), créer la base et l'utilisateu
 
 ```sql
 CREATE DATABASE coop_moto;
-CREATE USER 'coop_moto'@'localhost' IDENTIFIED BY 'change-me';
+CREATE USER 'coop_moto'@'localhost' IDENTIFIED BY '';
 GRANT ALL PRIVILEGES ON coop_moto.* TO 'coop_moto'@'localhost';
 ```
 
