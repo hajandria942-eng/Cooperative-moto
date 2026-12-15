@@ -37,3 +37,14 @@ script de migration.
 
 Le taux compte les dates calendaires de panne (bornes incluses), même quand une
 période traverse plusieurs mois, puis le rapporte à 25 jours ouvrés par mois.
+
+## Salaires journaliers
+
+- Configurer le versement minimum par moto : `/versements-minimums`
+- Modifier les taux avec une date d’effet : `/parametres-salaires`
+- Calculer et afficher les salaires d’une journée : `/salaires`
+
+Le versement pris en compte est la somme des recettes de chaque moto pour la
+journée. Ce total est appliqué à chaque livreur ayant conduit cette moto ce
+jour-là. Les salaires sont enregistrés avec leur minimum et leur taux appliqués;
+un nouveau calcul ne modifie pas les salaires déjà enregistrés.
